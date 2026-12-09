@@ -4,10 +4,12 @@ const closeBtn = document.querySelector('.wsd-close-btn');
 const cancelBtn = document.querySelector('.wsd-modal-cancel');
 const confirmBtn = document.querySelector('.wsd-modal-confirm');
 
+const app = new URLSearchParams(window.location.search).get('app');
+
 function createPage() {
     // URL simulada que você deseja carregar. 
     // Certifique-se de que o arquivo existe!
-    const jsonUrl = 'res/apps/memorygame.json'; 
+    const jsonUrl = `res/apps/${app}.json`; 
 
     document.addEventListener('DOMContentLoaded', async () => {
         try {

@@ -46,7 +46,7 @@ function getFooterHTML() {
 
             <!-- Direitos Autorais e Marca -->
             <div class="wsd-footer-bottom wsd-container text-center">
-                <p class="wsd-copyright">&copy; <time datetime="2025">2025</time> WorldscaleSD. Todos os direitos reservados.</p>
+                <p class="wsd-copyright">&copy; <time datetime="2027">2027</time> WorldscaleSD. Todos os direitos reservados.</p>
             </div>
         </footer>
     `;

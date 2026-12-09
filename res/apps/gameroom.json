@@ -1,0 +1,81 @@
+{
+	"id":"GameRoom",
+	"icon":{
+		"url":"https://play-lh.googleusercontent.com/Wlfu84PTf7cGCWOkO2OSR035An8kHRHUhspwc8DsAXvMELW9pgOoLbGbP96mS1e7mTj9tPEl_meQ_2m5qTal=w240-h480-rw",
+		"ariaLabel":"Ícone do aplicativo GameRoom."
+	},
+	"appName":"GameRoom",
+	"message":"Reúna os amigos, escolha a brincadeira e deixe a diversão acontecer.",
+	"reviews": {
+		"star": 5,
+		"total": "10"
+	},
+	"text":"Reúna os amigos, escolha a brincadeira e deixe a diversão acontecer. O GameRoom reúne jogos casuais e ferramentas práticas em um só aplicativo para deixar suas partidas em grupo mais dinâmicas, organizadas e divertidas.\n\nSeja em uma noite de jogos em família, uma reunião com amigos ou uma partida de tabuleiro, você tem tudo o que precisa na palma da mão para evitar improvisos e manter o ritmo da partida.",
+	"url": "https://play.google.com/store/apps/details?id=br.com.worldscalesd.gameroom&hl=pt_BR",
+	"avaiable": "Disponível para Android. Sem anúncios.",
+	"image":{
+		"title":"Galeria de Imagens",
+		"images": [
+			{
+				"url":"https://play-lh.googleusercontent.com/5pAnkhfaV720VlqMaE7xjGPoWUsvQ0w8O2cOiHbND6WkZvqHx-yX8iY8ymKBcTGd-QzKs_XlYHnw4v_uJxZwcQ=w526-h296-rw",
+				"ariaLabel":"Configurações do aplicativo GameRoom."
+			},
+			{
+				"url":"https://play-lh.googleusercontent.com/Cg1r0jyEpQE_bQ7pCA8f2hRQrxh9Pawj06tSGAgkecvN4743S8fHjmmK7LFcXKFRRdzmQnLtf_8Yg-KgktYx=w526-h296-rw",
+				"ariaLabel":"Jogando dados."
+			},
+			{
+				"url":"https://play-lh.googleusercontent.com/IuHtq40wzWPtpTBJ1B48EC47ZhJvZ-5s4GwFNhjPjGqt9ue3lrVbQesxw0eY_iwsvhL9kusBKG4sRUgAQe9I=w526-h296-rw",
+				"ariaLabel":"Seletor de nomes aleatórios."
+			},
+			{
+				"url":"https://play-lh.googleusercontent.com/zQjBSnfsRpLqmZz7H1AvysiVVw12fhq9WEabuQVsdOMJqwOuMROPD6vzLIsTzc_I4kjFzZa4GSaCFMbY4-6-=w526-h296-rw",
+				"ariaLabel":"Tela do jogo Impostor."
+			}
+		]
+	},
+	"privacy": {
+		"permissions": [
+			{
+				"name":"Nenhuma",
+				"reason":"O GameRoom não necessita de permissões para ser utilizado."
+			}
+		]
+	},
+	"versions": [
+		{
+			"number": "2.0",
+			"date": "06 de Dezembro, 2026",
+			"title": "Novos jogos adicionados e melhorias na interface",
+			"itens": [
+				"<span class='wsd-version-tag-new'>NOVO:</span> Jogos de Festa - Contato e Quem sabe mais?",
+				"<span class='wsd-version-tag-new'>NOVO:</span> Adição da categoria Marcador com ferramentas para desenho, marcação de pontos e fichas.",
+				"Melhorias na performance geral da interface."
+			]
+		},
+		{
+			"number": "1.0.0",
+			"date": "24 de Novembro, 2026",
+			"title": "Lançamento Principal: GameRoom 1.0",
+			"itens": [
+				"Dados digitais para sorteios rápidos.",
+				"Temporizadores com cronômetro, contagem regressiva e controle de turnos por jogador.",
+				"Seletores de nomes, cores e palitos para decidir quem começa.",
+				"Interface moderna e intuitiva para jogar com amigos e família."
+			]
+		}
+	],
+	"backlog": [
+		{
+			"title": "Adição de jogos solo",
+			"text": "Criação de uma seção de jogos solo, como quebra-cabeças e desafios de memória, para que os usuários possam se divertir mesmo quando estiverem sozinhos.",
+			"priority": "Média",
+			"status": "Em Planejamento"
+		}
+	],
+	"finalAction": {
+		"title": "Pronto para sair do tédio e reunir os amigos?",
+		"text": "Baixe o GameRoom e transforme qualquer encontro em uma experiência divertida e organizada.",
+		"buttonText": "Baixar GameRoom Agora"
+	}
+}
