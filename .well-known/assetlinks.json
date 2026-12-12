@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "br.com.worldscalesd.gameroom",
+      "sha256_cert_fingerprints": [
+        "A4:12:A8:9F:8F:51:A2:10:5D:EF:C9:C1:3F:9B:32:84:6C:57:C9:50:06:5A:06:87:13:8D:E5:2A:46:B0:59:8A",
+        "0A:E3:4F:30:E1:5F:91:80:E2:5B:A2:1B:AD:54:C8:35:FD:19:CD:A5:E6:B8:E8:5F:99:0F:09:8D:BB:DB:05:79",
+        "A2:87:8E:68:1F:29:E1:CA:38:73:88:26:31:FF:83:5A:20:AF:F2:88:B8:14:1E:B4:F2:E0:D3:CB:7B:67:AF:62"
+      ]
+    }
+  }
+]
