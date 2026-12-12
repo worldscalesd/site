@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090d18" />
+  <title>GameRoom — Entrar na Sala</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #090d18;
+      --surface: #131a2e;
+      --surface-light: #1e2942;
+      --accent: #6366f1;
+      --accent-hover: #4f46e5;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100dvh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: radial-gradient(circle at top, #1e1b4b, var(--bg) 62%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    .card {
+      width: 100%;
+      max-width: 390px;
+      background: var(--surface);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 22px;
+      padding: 28px 22px;
+      text-align: center;
+      display: grid;
+      gap: 14px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+    .badge {
+      justify-self: center;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(99, 102, 241, 0.18);
+      color: #c7d2fe;
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+    }
+    h1 { font-size: 1.65rem; font-weight: 900; letter-spacing: 0.4px; }
+    p { color: var(--muted); font-size: 0.94rem; line-height: 1.45; }
+    .code-box {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      background: var(--surface-light);
+      border: 1px dashed rgba(165, 180, 252, 0.5);
+    }
+    .code-value {
+      font-size: 1.65rem;
+      font-weight: 900;
+      letter-spacing: 5px;
+      color: #a5b4fc;
+      font-variant-numeric: tabular-nums;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 12px 18px;
+      border-radius: 12px;
+      border: 0;
+      text-decoration: none;
+      font: inherit;
+      font-weight: 800;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:active { background: var(--accent-hover); }
+    .btn-secondary { background: rgba(255, 255, 255, 0.08); color: var(--text); }
+    .btn-copy {
+      min-height: 36px;
+      padding: 6px 12px;
+      font-size: 0.82rem;
+      background: rgba(255, 255, 255, 0.1);
+      color: var(--text);
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <span id="game-badge" class="badge" hidden></span>
+    <h1>GameRoom</h1>
+    <p id="status-msg">Abrindo a sala no aplicativo...</p>
+
+    <div id="code-box" class="code-box" hidden>
+      <span id="room-code" class="code-value"></span>
+      <button type="button" id="btn-copy" class="btn btn-copy">Copiar</button>
+    </div>
+
+    <a id="btn-open-app" class="btn btn-primary" href="#">Abrir no GameRoom</a>
+    <a id="btn-play-store" class="btn btn-secondary" href="https://play.google.com/store/apps/details?id=br.com.worldscalesd.gameroom&hl=pt_BR">
+      Baixar na Google Play
+    </a>
+  </main>
+
+  <script>
+    (function () {
+      var PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=br.com.worldscalesd.gameroom&hl=pt_BR';
+      var GAME_NAMES = {
+        password: 'Senha',
+        impostor: 'Impostor',
+        contact: 'Contato',
+        knowMore: 'Quem sabe mais?'
+      };
+
+      var params = new URLSearchParams(window.location.search);
+      var game = (params.get('game') || '').trim();
+      var room = (params.get('room') || '').trim().toUpperCase();
+
+      var badgeEl = document.getElementById('game-badge');
+      var codeBoxEl = document.getElementById('code-box');
+      var codeEl = document.getElementById('room-code');
+      var copyBtn = document.getElementById('btn-copy');
+      var openBtn = document.getElementById('btn-open-app');
+      var storeBtn = document.getElementById('btn-play-store');
+      var statusEl = document.getElementById('status-msg');
+
+      if (game) {
+        badgeEl.textContent = 'Jogo: ' + (GAME_NAMES[game] || game);
+        badgeEl.hidden = false;
+      }
+
+      if (room) {
+        codeEl.textContent = room;
+        codeBoxEl.hidden = false;
+        copyBtn.addEventListener('click', function () {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(room).then(function () {
+              copyBtn.textContent = 'Copiado!';
+              setTimeout(function () { copyBtn.textContent = 'Copiar'; }, 1800);
+            }).catch(function () {});
+          }
+        });
+      }
+
+      var query = 'game=' + encodeURIComponent(game) + '&room=' + encodeURIComponent(room);
+      var deepLink = 'gameroom://join?' + query;
+      var intentUrl =
+        'intent://join?' + query +
+        '#Intent;scheme=gameroom;package=br.com.worldscalesd.gameroom;' +
+        'S.browser_fallback_url=' + encodeURIComponent(PLAY_STORE_URL) + ';end';
+
+      var isAndroid = /Android/i.test(navigator.userAgent);
+      openBtn.href = isAndroid ? intentUrl : deepLink;
+      storeBtn.href = PLAY_STORE_URL;
+
+      if (game && room) {
+        var didHide = false;
+        document.addEventListener('visibilitychange', function () {
+          if (document.hidden) didHide = true;
+        });
+
+        // No Android, intent:// abre direto o app na sala ou redireciona automaticamente para a Play Store
+        window.location.href = isAndroid ? intentUrl : deepLink;
+
+        setTimeout(function () {
+          if (!didHide) {
+            statusEl.textContent = 'Se o aplicativo não abriu automaticamente, toque abaixo para abrir ou baixar na Google Play.';
+          }
+        }, 1600);
+      } else {
+        statusEl.textContent = 'Baixe o GameRoom na Google Play e jogue com seus amigos!';
+        openBtn.hidden = true;
+      }
+    })();
+  </script>
+</body>
+</html>
