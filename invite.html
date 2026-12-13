@@ -111,11 +111,13 @@
     </a>
   </main>
 
-  <script>
+    <script>
     (function () {
       var PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=br.com.worldscalesd.gameroom&hl=pt_BR';
       var GAME_NAMES = {
         password: 'Senha',
+        dots: 'Jogo dos Pontos',
+        icebreaker: 'Quebrar o Gelo',
         impostor: 'Impostor',
         contact: 'Contato',
         knowMore: 'Quem sabe mais?'
@@ -168,14 +170,14 @@
           if (document.hidden) didHide = true;
         });
 
-        // No Android, intent:// abre direto o app na sala ou redireciona automaticamente para a Play Store
-        window.location.href = isAndroid ? intentUrl : deepLink;
+        // Tenta abrir o app sem fallback automático para a Play Store (evita bloqueio do Chrome)
+        window.location.href = deepLink;
 
         setTimeout(function () {
           if (!didHide) {
-            statusEl.textContent = 'Se o aplicativo não abriu automaticamente, toque abaixo para abrir ou baixar na Google Play.';
+            statusEl.textContent = 'Toque em "Abrir no GameRoom" para entrar direto na sala (ou instalar se ainda não tiver o app).';
           }
-        }, 1600);
+        }, 1200);
       } else {
         statusEl.textContent = 'Baixe o GameRoom na Google Play e jogue com seus amigos!';
         openBtn.hidden = true;
