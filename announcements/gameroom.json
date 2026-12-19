@@ -30,10 +30,10 @@
       "endsAt": null
     },
     {
-      "id": "novos-jogos-2026",
+      "id": "novos-jogos-inf-2026",
       "active": true,
       "priority": 10,
-      "variant": "promo",
+      "variant": "info",
       "title": {
         "pt": "Aguarde, vem mais por ai!",
         "en": "Wait, something new is coming!",
@@ -51,6 +51,42 @@
       "dismissible": true,
       "startsAt": null,
       "endsAt": null
+    },
+    {
+      "id": "teste-newmsg-warning",
+      "active": true,
+      "priority": 8,
+      "variant": "warning",
+      "title": {
+        "pt": "🎂 FESTEJANDO LANÇAMENTO 🎉"
+      },
+      "message": {
+        "pt": "Boas vindas ao novo GameRoom! Estamos muito felizes em compartilhar essa novidade com você. Aproveite para explorar os novos recursos e se divertir com nossos jogos!"
+      },
+      "ctaLabel": null,
+      "ctaAction": null,
+      "dismissible": true,
+      "startsAt": null,
+      "endsAt": null
+    },
+    {
+      "id": "novos-jogos-2026",
+      "active": true,
+      "priority": 9,
+      "variant": "update",
+      "title": {
+        "pt": "🎅 Feliz Natal! 🎄",
+        "en": "🎅 Happy Christmas! 🎄"
+      },
+      "message": {
+        "pt": "A equipe do GameRoom deseja a todos um Natal cheio de alegria e diversão! Que este período seja repleto de momentos especiais com amigos e familiares.",
+        "en": "The GameRoom team wishes everyone a joyful and fun Christmas! May this period be filled with special moments with friends and family."
+      },
+      "ctaLabel": "Adquira o Clube GameRoom",
+      "ctaAction": "modal:club",
+      "dismissible": false,
+      "startsAt": "2026-01-20T00:00:00Z",
+      "endsAt": "2026-12-21T17:00:00Z"
     }
   ]
 }
