@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "announcements": [
+    {
+      "id": "novidades-baralhos-2026",
+      "active": true,
+      "priority": 10,
+      "variant": "promo",
+      "title": {
+        "pt": "Aguarde, estamos preparando novidades!",
+        "en": "Wait, we are preparing news!",
+        "es": "Espere, estamos preparando novedades!",
+        "uk": "Зачекайте, ми готуємо новини!"
+      },
+      "message": {
+        "pt": "Em breve: mais palavras e perguntas para os jogos de baralho.",
+        "en": "Coming soon: more words and questions for deck games.",
+        "es": "Muy pronto: más palabras y preguntas para los juegos de mazo.",
+        "uk": "Незабаром: більше слів і запитань для карткових ігор."
+      },
+      "ctaLabel": {
+        "pt": "Ver jogos de festa",
+        "en": "Explore party games",
+        "es": "Ver juegos de fiesta",
+        "uk": "Ігри для компанії"
+      },
+      "ctaAction": "route:partyGames",
+      "dismissible": true,
+      "startsAt": null,
+      "endsAt": null
+    },
+    {
+      "id": "novos-jogos-2026",
+      "active": true,
+      "priority": 10,
+      "variant": "promo",
+      "title": {
+        "pt": "Aguarde, vem mais por ai!",
+        "en": "Wait, something new is coming!",
+        "es": "Espere, algo nuevo está llegando!",
+        "uk": "Зачекайте, щось нове вже на підході!"
+      },
+      "message": {
+        "pt": "Em breve: Novos jogos e dinâmicas para tornar sua experiência ainda melhor.",
+        "en": "Coming soon: New games and dynamics to make your experience even better.",
+        "es": "Muy pronto: Nuevos juegos y dinámicas para hacer que tu experiencia sea aún mejor.",
+        "uk": "Незабаром: Нові ігри та динаміка, щоб зробити ваш досвід ще кращим."
+      },
+      "ctaLabel": null,
+      "ctaAction": null,
+      "dismissible": true,
+      "startsAt": null,
+      "endsAt": null
+    }
+  ]
+}
