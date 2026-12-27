@@ -3,7 +3,7 @@
   "announcements": [
     {
       "id": "novidades-baralhos-2026",
-      "active": true,
+      "active": false,
       "priority": 10,
       "variant": "promo",
       "title": {
@@ -31,7 +31,7 @@
     },
     {
       "id": "novos-jogos-inf-2026",
-      "active": true,
+      "active": false,
       "priority": 10,
       "variant": "info",
       "title": {
@@ -54,7 +54,7 @@
     },
     {
       "id": "teste-newmsg-warning",
-      "active": true,
+      "active": false,
       "priority": 8,
       "variant": "warning",
       "title": {
@@ -70,23 +70,27 @@
       "endsAt": null
     },
     {
-      "id": "01-novos-jogos-2026",
+      "id": "01-fix-multiplayer-2026",
       "active": true,
-      "priority": 9,
+      "priority": 10,
       "variant": "update",
       "title": {
-        "pt": "🎅 Feliz Natal! 🎄",
-        "en": "🎅 Happy Christmas! 🎄"
+        "pt": "🪳 Correção de bugs no multiplayer",
+        "en": "🪳 Multiplayer bug fixes",
+        "es": "🪳 Corrección de errores en multijugador",
+        "uk": "🪳 Виправлення помилок у багатокористувацькому режимі"
       },
       "message": {
-        "pt": "A equipe do GameRoom deseja a todos um Natal cheio de alegria e diversão! Que este período seja repleto de momentos especiais com amigos e familiares.",
-        "en": "The GameRoom team wishes everyone a joyful and fun Christmas! May this period be filled with special moments with friends and family."
+        "pt": "Corrigimos alguns bugs que estavam afetando a experiência de jogo no modo multiplayer. Agora você pode jogar com seus amigos sem interrupções!",
+        "en": "We fixed some bugs that were affecting the multiplayer gaming experience. Now you can play with your friends without interruptions!",
+        "es": "Hemos corregido algunos errores que estaban afectando la experiencia de juego en el modo multijugador. ¡Ahora puedes jugar con tus amigos sin interrupciones!",
+        "uk": "Ми виправили деякі помилки, які впливали на досвід гри в багатокористувацькому режимі. Тепер ви можете грати з друзями без перерв!"
       },
-      "ctaLabel": "Adquira o Clube GameRoom",
-      "ctaAction": "modal:club",
+      "ctaLabel": "Atualizar agora",
+      "ctaAction": "https://play.google.com/store/apps/details?id=br.com.worldscalesd.gameroom",
       "dismissible": false,
-      "startsAt": "2026-12-22T18:00:00Z",
-      "endsAt": "2026-12-22T21:30:00Z"
+      "startsAt": null,
+      "endsAt": null
     }
   ]
 }
