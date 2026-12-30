@@ -1,96 +1,203 @@
 {
-  "version": 1,
   "announcements": [
     {
-      "id": "novidades-baralhos-2026",
-      "active": false,
-      "priority": 10,
-      "variant": "promo",
+      "id": "update-v6-0-hero",
+      "active": true,
+      "priority": 1000,
+      "variant": "update",
+      "layout": "hero",
+      "badge": {
+        "pt": "Novidade · v6.0",
+        "en": "What's new · v6.0",
+        "es": "Novedad · v6.0",
+        "uk": "Новинка · v6.0"
+      },
       "title": {
-        "pt": "Aguarde, estamos preparando novidades!",
-        "en": "Wait, we are preparing news!",
-        "es": "Espere, estamos preparando novedades!",
-        "uk": "Зачекайте, ми готуємо новини!"
+        "pt": "O GameRoom 6.0 chegou!",
+        "en": "GameRoom 6.0 is here!",
+        "es": "¡Llegó GameRoom 6.0!",
+        "uk": "GameRoom 6.0 вже тут!"
       },
       "message": {
-        "pt": "Em breve: mais palavras e perguntas para os jogos de baralho.",
-        "en": "Coming soon: more words and questions for deck games.",
-        "es": "Muy pronto: más palabras y preguntas para los juegos de mazo.",
-        "uk": "Незабаром: більше слів і запитань для карткових ігор."
+        "pt": "Grupos online com votação de jogos, reações ao vivo, placar para compartilhar e partidas muito mais fluidas.",
+        "en": "Online groups with game voting, live emoji reactions, shareable scoreboards, and much smoother matches.",
+        "es": "Grupos online con votación de juegos, reacciones en vivo, marcador para compartir y partidas más fluidas.",
+        "uk": "Онлайн-групи з голосуванням за ігри, живі реакції, таблиці для шерингу та ще плавніші партії."
+      },
+      "background": "#0F3D3E 0, #115E59 52, #0B1B2B 100, 135",
+      "overlayOpacity": 0.45,
+      "badgeStyle": {
+        "color": "#6EE7B7",
+        "background": "#34D3992E",
+        "size": "sm",
+        "weight": "bold",
+        "font": "sans",
+        "italic": false,
+        "uppercase": true,
+        "shadow": "none"
+      },
+      "titleStyle": {
+        "color": "#F8FAFC",
+        "size": "lg",
+        "weight": "extrabold",
+        "font": "display",
+        "italic": false,
+        "uppercase": false,
+        "shadow": "soft"
+      },
+      "messageStyle": {
+        "color": "#CBD5E1",
+        "size": "md",
+        "weight": "normal",
+        "font": "sans",
+        "italic": false,
+        "uppercase": false,
+        "shadow": "none"
       },
       "ctaLabel": {
-        "pt": "Ver jogos de festa",
-        "en": "Explore party games",
-        "es": "Ver juegos de fiesta",
-        "uk": "Ігри для компанії"
+        "pt": "Atualizar grátis",
+        "en": "Update for free",
+        "es": "Actualizar gratis",
+        "uk": "Оновити безкоштовно"
       },
-      "ctaAction": "route:partyGames",
-      "dismissible": true,
-      "startsAt": null,
-      "endsAt": null
-    },
-    {
-      "id": "novos-jogos-inf-2026",
-      "active": false,
-      "priority": 10,
-      "variant": "info",
-      "title": {
-        "pt": "Aguarde, vem mais por ai!",
-        "en": "Wait, something new is coming!",
-        "es": "Espere, algo nuevo está llegando!",
-        "uk": "Зачекайте, щось нове вже на підході!"
-      },
-      "message": {
-        "pt": "Em breve: Novos jogos e dinâmicas para tornar sua experiência ainda melhor.",
-        "en": "Coming soon: New games and dynamics to make your experience even better.",
-        "es": "Muy pronto: Nuevos juegos y dinámicas para hacer que tu experiencia sea aún mejor.",
-        "uk": "Незабаром: Нові ігри та динаміка, щоб зробити ваш досвід ще кращим."
-      },
-      "ctaLabel": null,
-      "ctaAction": null,
-      "dismissible": true,
-      "startsAt": null,
-      "endsAt": null
-    },
-    {
-      "id": "teste-newmsg-warning",
-      "active": false,
-      "priority": 8,
-      "variant": "warning",
-      "title": {
-        "pt": "🎂 FESTEJANDO LANÇAMENTO 🎉"
-      },
-      "message": {
-        "pt": "Boas vindas ao novo GameRoom! Estamos muito felizes em compartilhar essa novidade com você. Aproveite para explorar os novos recursos e se divertir com nossos jogos!"
-      },
-      "ctaLabel": null,
-      "ctaAction": null,
-      "dismissible": true,
-      "startsAt": null,
-      "endsAt": null
-    },
-    {
-      "id": "01-fix-multiplayer-2026",
-      "active": true,
-      "priority": 10,
-      "variant": "update",
-      "title": {
-        "pt": "🪳 Correção de bugs no multiplayer",
-        "en": "🪳 Multiplayer bug fixes",
-        "es": "🪳 Corrección de errores en multijugador",
-        "uk": "🪳 Виправлення помилок у багатокористувацькому режимі"
-      },
-      "message": {
-        "pt": "Corrigimos alguns bugs que estavam afetando a experiência de jogo no modo multiplayer. Agora você pode jogar com seus amigos sem interrupções!",
-        "en": "We fixed some bugs that were affecting the multiplayer gaming experience. Now you can play with your friends without interruptions!",
-        "es": "Hemos corregido algunos errores que estaban afectando la experiencia de juego en el modo multijugador. ¡Ahora puedes jugar con tus amigos sin interrupciones!",
-        "uk": "Ми виправили деякі помилки, які впливали на досвід гри в багатокористувацькому режимі. Тепер ви можете грати з друзями без перерв!"
-      },
-      "ctaLabel": "Atualizar agora",
       "ctaAction": "https://play.google.com/store/apps/details?id=br.com.worldscalesd.gameroom",
       "dismissible": false,
       "startsAt": null,
-      "endsAt": null
+      "endsAt": null,
+      "minVersion": "1.0",
+      "belowVersion": "6.0",
+      "minBuild": 1,
+      "belowBuild": 19
+    },
+    {
+      "id": "promo-impostor-compact",
+      "active": false,
+      "priority": 50,
+      "variant": "promo",
+      "layout": "compact",
+      "badge": {
+        "pt": "Destaque",
+        "en": "Featured",
+        "es": "Destacado",
+        "uk": "Рекомендовано"
+      },
+      "title": {
+        "pt": "Já testou o Impostor online?",
+        "en": "Tried Impostor online yet?",
+        "es": "¿Ya probaste Impostor online?",
+        "uk": "Вже грали в Самозванця онлайн?"
+      },
+      "message": {
+        "pt": "Convide a mesa por link ou QR Code.",
+        "en": "Invite your table via link or QR Code.",
+        "es": "Invita a la mesa por enlace o código QR.",
+        "uk": "Запросіть друзів за посиланням або QR-кодом."
+      },
+      "ctaLabel": {
+        "pt": "Jogar Impostor",
+        "en": "Play Impostor",
+        "es": "Jugar Impostor",
+        "uk": "Грати"
+      },
+      "ctaAction": "game:impostor",
+      "dismissible": true,
+      "minVersion": "5.2"
+    },
+    {
+      "id": "promo-party-night",
+      "active": true,
+      "priority": 100,
+      "variant": "promo",
+      "layout": "split",
+      "badge": {
+        "pt": "DESTAQUE",
+        "en": "FEATURED",
+        "es": "DESTACADO",
+        "uk": "РЕКОМЕНДОВАНО"
+      },
+      "title": {
+        "pt": "Noite de festa com a galera",
+        "en": "Party night with friends",
+        "es": "Noche de fiesta con amigos",
+        "uk": "Вечірка з друзями"
+      },
+      "message": {
+        "pt": "Reúna os amigos no mesmo celular ou online em segundos.",
+        "en": "Gather your friends on one phone or online in seconds.",
+        "es": "Reúne a tus amigos en el mismo celular u online en segundos.",
+        "uk": "Збери друзів на одному телефоні або онлайн за секунди."
+      },
+      "background": "./assets/menu/backgrounds/menu-gameroom.webp",
+      "backgroundPosition": "center 14%",
+      "overlayOpacity": 0.72,
+      "badgeStyle": {
+        "color": "#FCD34D",
+        "background": "#F59E0B38",
+        "size": "sm",
+        "weight": "bold",
+        "font": "sans",
+        "italic": false,
+        "uppercase": true,
+        "shadow": "none"
+      },
+      "titleStyle": {
+        "color": "#F8F7FF",
+        "size": "lg",
+        "weight": "extrabold",
+        "font": "display",
+        "italic": false,
+        "uppercase": false,
+        "shadow": "none"
+      },
+      "messageStyle": {
+        "color": "#E2E8F0",
+        "size": "md",
+        "weight": "normal",
+        "font": "sans",
+        "italic": false,
+        "uppercase": false,
+        "shadow": "none"
+      },
+      "ctaLabel": {
+        "pt": "Ver jogos de festa ▶",
+        "en": "Browse party games ▶",
+        "es": "Ver juegos de fiesta ▶",
+        "uk": "Ігри для компанії ▶"
+      },
+      "ctaAction": "route:partyGames",
+      "dismissible": false
+    }
+  ],
+    "featured": [
+    {
+      "id": "icebreaker",
+      "active": true,
+      "promoImage": "./assets/games/icebreaker.webp"
+    },
+    {
+      "id": "impostor",
+      "active": true,
+      "promoImage": "./assets/games/impostor.webp"
+    },
+    {
+      "id": "dots",
+      "active": true,
+      "promoImage": "./assets/games/dots.webp"
+    },
+    {
+      "id": "knowMore",
+      "active": true,
+      "promoImage": "./assets/games/knowmore.webp"
+    },
+    {
+      "id": "contact",
+      "active": true,
+      "promoImage": "./assets/games/contact.webp"
+    },
+    {
+      "id": "password",
+      "active": true,
+      "promoImage": "./assets/games/password.webp"
     }
   ]
 }
